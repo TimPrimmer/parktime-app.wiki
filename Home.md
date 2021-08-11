@@ -11,3 +11,5 @@
 * New featured park in hero each time with park name (& link to details page)
 * Individual full details park page
 * Modal is just simplified/quick view 
+* Add pagination
+* Filtering activities from results page
