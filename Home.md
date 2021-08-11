@@ -1,6 +1,6 @@
 ## Welcome to the parktime-app wiki!
 
-### # 9/10 - Brainstorm:
+### 9/10 - Brainstorm:
 * Add comments to individual parks - auth req
 * Upvoting parks - auth req
 * Sign-in 
