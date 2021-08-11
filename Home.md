@@ -13,3 +13,4 @@
 * Modal is just simplified/quick view 
 * Add pagination
 * Filtering activities from results page
+* Custom saved lists
