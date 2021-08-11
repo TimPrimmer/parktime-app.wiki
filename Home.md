@@ -9,3 +9,5 @@
 * Sign-in modal if on park details page
 * Some sort of interval or manual process to add new parks/pull new parks
 * New featured park in hero each time with park name (& link to details page)
+* Individual full details park page
+* Modal is just simplified/quick view 
